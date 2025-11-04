@@ -1,0 +1,2 @@
+2025-10-31 11:33:32 ERROR - Fatal: [SQLITE_ERROR] SQL error or missing database (cannot change into wal mode from within a transaction)
+2025-10-31 11:48:39 ERROR - Fatal: database in auto-commit mode

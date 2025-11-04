@@ -1,0 +1,4 @@
+2025-11-04 19:46:36 INFO  - Schema initialized successfully.
+2025-11-04 19:46:36 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-04 19:48:26 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-04 19:48:57 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18

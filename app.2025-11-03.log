@@ -1,0 +1,22 @@
+2025-11-03 11:31:01 ERROR - Fatal: com.mysql.cj.jdbc.Driver
+2025-11-03 11:31:54 ERROR - Schema initialization failed
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'PRAGMA foreign_keys = ON' at line 1
+	at mysql.connector.j@9.5.0/com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at mysql.connector.j@9.5.0/com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at mysql.connector.j@9.5.0/com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:837)
+	at mysql.connector.j@9.5.0/com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:685)
+	at com.example.search.DBHelper.initSchema(DBHelper.java:25)
+	at com.example.search.DBHelper.<init>(DBHelper.java:18)
+	at com.example.search.Main.main(Main.java:17)
+2025-11-03 11:31:54 ERROR - Fatal: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'PRAGMA foreign_keys = ON' at line 1
+2025-11-03 11:33:07 INFO  - Schema initialized successfully.
+2025-11-03 11:33:07 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-03 11:33:36 INFO  - Schema initialized successfully.
+2025-11-03 11:33:36 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-03 11:34:17 INFO  - Database connection closed.
+2025-11-03 11:34:17 ERROR - Fatal: No line found
+2025-11-03 11:34:32 INFO  - Schema initialized successfully.
+2025-11-03 11:34:32 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-03 11:34:50 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-03 11:35:06 INFO  - Schema initialized successfully.
+2025-11-03 11:35:06 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
