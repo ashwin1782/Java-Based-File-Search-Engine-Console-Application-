@@ -1,4 +1,23 @@
-2025-11-04 19:46:36 INFO  - Schema initialized successfully.
-2025-11-04 19:46:36 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
-2025-11-04 19:48:26 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
-2025-11-04 19:48:57 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-11 15:08:36 INFO  - Schema initialized successfully.
+2025-11-11 15:08:36 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-11 15:09:21 INFO  - Starting indexing for F:\New folder\pdfs
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\CBP Template.pdf
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\dbms pl.pdf
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\week11.docx
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\WEEK3.docx
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\week6.docx
+2025-11-11 15:09:21 INFO  - Indexed file: F:\New folder\pdfs\week8.docx
+2025-11-11 15:11:55 ERROR - Error handling command 'clear': [SQLITE_ERROR] SQL error or missing database (no such table: postings)
+2025-11-11 15:12:17 INFO  - Schema initialized successfully.
+2025-11-11 15:12:17 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-11 15:12:31 INFO  - Starting indexing for F:\New folder\pdfs
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\CBP Template.pdf: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\dbms pl.pdf: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\week11.docx: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\WEEK3.docx: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\week6.docx: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:12:31 ERROR - Failed to index file F:\New folder\pdfs\week8.docx: [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:13:44 ERROR - Error handling command 'stats': [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:14:28 ERROR - Error handling command 'metadata-search ext=pdf': [SQLITE_ERROR] SQL error or missing database (no such table: files)
+2025-11-11 15:14:59 INFO  - User exit
+2025-11-11 15:14:59 INFO  - Database connection closed.

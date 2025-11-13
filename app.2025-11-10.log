@@ -1,0 +1,388 @@
+2025-11-04 19:46:36 INFO  - Schema initialized successfully.
+2025-11-04 19:46:36 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-04 19:48:26 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-04 19:48:57 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-10 00:14:24 INFO  - Schema initialized successfully.
+2025-11-10 00:14:24 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-10 00:18:17 ERROR - Indexing failed: java.nio.file.AccessDeniedException: F:\$RECYCLE.BIN\S-1-5-18
+2025-11-10 00:18:42 INFO  - Starting indexing for F:\25075A3207
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Areas.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 2
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Areas.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Avrg.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 4
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Avrg.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Copy of GIT SET GO PPT.pdf
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Digits.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 7
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Digits.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Electricbill.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 9
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Electricbill.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Evenodd.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 11
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Evenodd.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Larger.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 13
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Larger.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Largerr.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 15
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Largerr.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Reverse.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 17
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Reverse.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Salary.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 19
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Salary.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\SE  PPT .pptx
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Sum.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 22
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Sum.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\SumDigits.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 24
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\SumDigits.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Sumofn.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 26
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Sumofn.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Swapping.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 28
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Swapping.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Temp.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 30
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Temp.java
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Year.class
+2025-11-10 00:18:42 INFO  - Indexed content for fileId 32
+2025-11-10 00:18:42 INFO  - Indexed file: F:\25075A3207\Year.java
+2025-11-10 00:20:17 INFO  - Performed metadata-search with op AND
+2025-11-10 00:21:15 INFO  - Schema initialized successfully.
+2025-11-10 00:21:15 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-10 00:21:54 INFO  - Starting indexing for F:\New folder
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\23.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\30.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\3102005.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\A Comprehensive Guide to GeoServer.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\A Seminar on industrial training_1.pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\Adithya.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\ASHWIN SO.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\Ashwin[1].pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\cs cbp\trafficmanagement.xlsx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\hallticket23.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\Adobe Scan Aug 12, 2025.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\ashwinweekjava.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\Bhargavioops.record.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\javarecord2.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\OOP LAB WEEK 10.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\oopsweek4.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\smart_traffic_management_dataset.csv
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\Smart_Traffic_Management_PPT[1].pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week1opps record4-1.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week5 oop final.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week6 oop final.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week7 oops final.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week8 oop final.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\java\week9 oop final.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\KONDA.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\41.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\9int2.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\abc.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ain.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\Allotment Order.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ASH SO.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ASHOPTIONS.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ashtc.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ashwin.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ashwintc.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ATC.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\AO.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\Fee.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\JR.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\VNR FEE Receipt.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\interm.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\K ADITHYA LISI OF CLG.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\kondab.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\kondain.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\ktc.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\addahar.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\ADITHYA  2PHASE WEB Options.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\List_of_documents-for-MAITS.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\profile pic.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\pso.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\New folder\POLYCET\SO.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pdfs\week11.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pdfs\WEEK3.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pdfs\week6.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pdfs\week8.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pdfs.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\Ashwinoopsrecord.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\ashwinweek2java.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Bhargavioops.record.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\javarecord.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\jvrecord.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (100).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (101).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (80).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (81).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (82).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (83).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (84).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (85).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (86).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (87).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (88).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (89).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (90).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (91).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (92).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (93).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (94).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (95).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (96).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (97).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (98).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (99).png
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\New folder\week1opps record4-1.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\no.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\p2.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\pl.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\vishnu.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\week1opps record4.docx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\week1opps record4.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\week1opps.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\pics\WhatsApp Image 2025-08-22 at 18.39.10_68d23050.jpg
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\Presentation.pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\rank card.pdf
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\spell 2.pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\spell1.pptx
+2025-11-10 00:21:54 INFO  - Indexed file: F:\New folder\STATE BOARD OF TECHNICAL EDUCATION AND TRAINING TELANGANA.pdf
+2025-11-10 00:38:11 INFO  - Schema initialized successfully.
+2025-11-10 00:38:11 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-10 00:39:06 INFO  - Starting indexing for F:\New folder
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\23.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\30.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\3102005.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\A Comprehensive Guide to GeoServer.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\A Seminar on industrial training_1.pptx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\Adithya.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\ASHWIN SO.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\Ashwin[1].pptx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\cs cbp\trafficmanagement.xlsx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\hallticket23.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\Adobe Scan Aug 12, 2025.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\ashwinweekjava.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\Bhargavioops.record.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\javarecord2.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\OOP LAB WEEK 10.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\oopsweek4.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\smart_traffic_management_dataset.csv
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\Smart_Traffic_Management_PPT[1].pptx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week1opps record4-1.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week5 oop final.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week6 oop final.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week7 oops final.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week8 oop final.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\java\week9 oop final.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\KONDA.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\41.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\9int2.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\abc.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ain.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\Allotment Order.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ASH SO.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ASHOPTIONS.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ashtc.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ashwin.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ashwintc.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ATC.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\AO.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\Fee.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\JR.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\VNR FEE Receipt.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\interm.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\K ADITHYA LISI OF CLG.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\kondab.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\kondain.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\ktc.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\addahar.jpg
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\ADITHYA  2PHASE WEB Options.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\List_of_documents-for-MAITS.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\profile pic.jpg
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\pso.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\New folder\POLYCET\SO.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pdfs\week11.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pdfs\WEEK3.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pdfs\week6.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pdfs\week8.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pdfs.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\Ashwinoopsrecord.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\ashwinweek2java.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Bhargavioops.record.docx
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\javarecord.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\jvrecord.pdf
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (100).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (101).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (80).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (81).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (82).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (83).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (84).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (85).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (86).png
+2025-11-10 00:39:06 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (87).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (88).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (89).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (90).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (91).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (92).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (93).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (94).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (95).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (96).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (97).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (98).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (99).png
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\New folder\week1opps record4-1.pdf
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\no.jpg
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\p2.jpg
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\pl.jpg
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\vishnu.jpg
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\week1opps record4.docx
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\week1opps record4.pdf
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\week1opps.pdf
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\pics\WhatsApp Image 2025-08-22 at 18.39.10_68d23050.jpg
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\Presentation.pptx
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\rank card.pdf
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\spell 2.pptx
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\spell1.pptx
+2025-11-10 00:39:07 INFO  - Indexed file: F:\New folder\STATE BOARD OF TECHNICAL EDUCATION AND TRAINING TELANGANA.pdf
+2025-11-10 00:40:10 INFO  - Performed content-search: 'System'
+2025-11-10 00:41:57 ERROR - Error handling command 'resort content by=size order=asc': null
+2025-11-10 00:42:11 ERROR - Error handling command 'resort content order=asc': null
+2025-11-10 00:43:52 INFO  - Performed metadata-search with op AND
+2025-11-10 00:44:27 INFO  - Performed metadata-search with op AND
+2025-11-10 00:54:09 INFO  - User exit
+2025-11-10 00:54:09 INFO  - Database connection closed.
+2025-11-10 11:57:02 INFO  - Schema initialized successfully.
+2025-11-10 11:57:02 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-10 11:57:29 INFO  - Starting indexing for F:\New folder
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\23.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\30.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\3102005.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\A Comprehensive Guide to GeoServer.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\A Seminar on industrial training_1.pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\Adithya.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\ASHWIN SO.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\Ashwin[1].pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\cs cbp\trafficmanagement.xlsx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\hallticket23.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\Adobe Scan Aug 12, 2025.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\ashwinweekjava.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\Bhargavioops.record.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\javarecord2.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\OOP LAB WEEK 10.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\oopsweek4.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\smart_traffic_management_dataset.csv
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\Smart_Traffic_Management_PPT[1].pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week1opps record4-1.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week5 oop final.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week6 oop final.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week7 oops final.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week8 oop final.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\java\week9 oop final.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\KONDA.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\41.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\9int2.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\abc.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ain.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\Allotment Order.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ASH SO.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ASHOPTIONS.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ashtc.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ashwin.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ashwintc.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ATC.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\AO.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\Fee.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\JR.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\CLG DOC\VNR FEE Receipt.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\interm.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\K ADITHYA LISI OF CLG.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\kondab.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\kondain.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\ktc.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\addahar.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\ADITHYA  2PHASE WEB Options.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\List_of_documents-for-MAITS.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\profile pic.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\pso.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\New folder\POLYCET\SO.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pdfs\week11.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pdfs\WEEK3.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pdfs\week6.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pdfs\week8.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pdfs.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\Ashwinoopsrecord.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\ashwinweek2java.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Bhargavioops.record.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\javarecord.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\jvrecord.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (100).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (101).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (80).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (81).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (82).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (83).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (84).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (85).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (86).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (87).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (88).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (89).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (90).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (91).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (92).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (93).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (94).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (95).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (96).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (97).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (98).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\Screenshot (99).png
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\New folder\week1opps record4-1.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\no.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\p2.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\pl.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\vishnu.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\week1opps record4.docx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\week1opps record4.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\week1opps.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\pics\WhatsApp Image 2025-08-22 at 18.39.10_68d23050.jpg
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\Presentation.pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\rank card.pdf
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\spell 2.pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\spell1.pptx
+2025-11-10 11:57:29 INFO  - Indexed file: F:\New folder\STATE BOARD OF TECHNICAL EDUCATION AND TRAINING TELANGANA.pdf
+2025-11-10 11:58:16 INFO  - Performed content-search: 'System'
+2025-11-10 11:58:59 ERROR - Error handling command 'resort content order=desc': null
+2025-11-10 16:48:08 INFO  - User exit
+2025-11-10 16:48:08 INFO  - Database connection closed.
+2025-11-10 18:50:58 INFO  - Schema initialized successfully.
+2025-11-10 18:50:58 INFO  - Database initialized successfully at C:/sqlite/mydatabase.db
+2025-11-10 18:51:20 INFO  - Starting indexing for F:\New folder\java
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\Adobe Scan Aug 12, 2025.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\ashwinweekjava.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\Bhargavioops.record.docx
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\javarecord2.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\OOP LAB WEEK 10.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\oopsweek4.docx
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\smart_traffic_management_dataset.csv
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\Smart_Traffic_Management_PPT[1].pptx
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week1opps record4-1.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week5 oop final.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week6 oop final.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week7 oops final.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week8 oop final.pdf
+2025-11-10 18:51:20 INFO  - Indexed file: F:\New folder\java\week9 oop final.pdf
+2025-11-10 18:54:22 INFO  - Performed metadata-search with op AND
+2025-11-10 18:54:38 INFO  - Performed metadata-search with op AND
+2025-11-10 18:55:26 INFO  - User exit
+2025-11-10 18:55:26 INFO  - Database connection closed.

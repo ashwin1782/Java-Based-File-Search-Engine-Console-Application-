@@ -2,8 +2,8 @@ package com.example.search;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-
-import java.nio.file.Path;
+import java.sql.Statement;
+import java.sql.ResultSet;
 import java.util.List;
 import java.util.Scanner;
 
@@ -12,6 +12,7 @@ public class Main {
     private static final String DB_PATH = "C:/sqlite/mydatabase.db";
 
     public static void main(String[] args) {
+        
         System.out.println("JAVA BASED CONSOLE FILE SEARCH ENGINE");
         System.out.println("Type 'help' for commands.");
         try (DBHelper db = new DBHelper(DB_PATH)) {
@@ -22,7 +23,6 @@ public class Main {
             Scanner in = new Scanner(System.in);
             List<SearchEngine.SearchResult> lastContentResults = null;
             List<FileRecord> lastMetadataResults = null;
-
             printHelp();
 
             while (true) {
@@ -52,7 +52,6 @@ public class Main {
                             System.err.println("Indexing failed: " + ex.getMessage());
                         }
                     } else if (line.startsWith("metadata-search")) {
-                        // syntax: metadata-search name=<substr> ext=<ext> minsize=<bytes> maxsize=<bytes> op=AND|OR
                         String[] parts = line.split("\\s+");
                         String name = null, ext = null, op = "AND";
                         Long min = null, max = null;
@@ -66,6 +65,22 @@ public class Main {
                         }
                         lastMetadataResults = engine.metadataSearch(name, ext, min, max, op);
                         System.out.println("Results: " + lastMetadataResults.size());
+try {
+    db.insertLogEvent("SEARCH_STARTED", "metadata-search in " +"console");
+    String fileNameFilter = name;
+    String fileTypeFilter = ext;
+    String fileSizeFilter = null;
+    if (min != null || max != null) {
+        fileSizeFilter = (min != null ? (">=" + min) : "") + (max != null ? ("<=" + max) : "");
+    }
+    long searchId = db.insertSearchHistory("", fileNameFilter, fileTypeFilter, fileSizeFilter, op);
+    db.insertFilesFoundBatch(searchId, lastMetadataResults);
+    db.insertLogEvent("SEARCH_COMPLETED", "metadata-search completed, search_id=" + searchId + " results=" + lastMetadataResults.size());
+} catch (Exception e) {
+    try { db.insertLogEvent("ERROR", "metadata-search error: " + e.getMessage()); } catch (Exception ignore) {}
+    LOG.error("Failed to persist metadata search info: {}", e.getMessage());
+}
+
                         for (int i = 0; i < lastMetadataResults.size(); i++) {
                             System.out.printf("%d) %s%n", i + 1, lastMetadataResults.get(i));
                         }
@@ -74,13 +89,24 @@ public class Main {
                         String q = line.substring("content-search ".length()).trim();
                         lastContentResults = engine.contentSearch(q, 50);
                         System.out.println("Results: " + lastContentResults.size());
+List<FileRecord> filesList = lastContentResults.stream().map(r -> r.file).toList();
+
+try {
+    db.insertLogEvent("SEARCH_STARTED", "content-search '" + q + "'");
+    long searchId = db.insertSearchHistory("", null, null, null, "AND"); // or record operator and filters as appropriate
+    db.insertFilesFoundBatch(searchId, filesList);
+    db.insertLogEvent("SEARCH_COMPLETED", "content-search completed, search_id=" + searchId + " results=" + filesList.size());
+} catch (Exception e) {
+    try { db.insertLogEvent("ERROR", "content-search error: " + e.getMessage()); } catch (Exception ignore) {}
+    LOG.error("Failed to persist content search info: {}", e.getMessage());
+}
+
                         for (int i = 0; i < lastContentResults.size(); i++) {
                             var r = lastContentResults.get(i);
                             System.out.printf("%d) score=%.6f %s%n", i + 1, r.score, r.file);
                         }
                         LOG.info("Performed content-search: '{}'", q);
                     } else if (line.startsWith("resort ")) {
-                        // resort results: resort <metadata|content> by=<name|size|date> order=asc|desc
                         String[] parts = line.split("\\s+");
                         if (parts.length < 2) { System.out.println("resort <metadata|content> by=<name|size|date> order=asc|desc"); continue; }
                         String which = parts[1];
@@ -97,7 +123,6 @@ public class Main {
                                 System.out.printf("%d) %s%n", i + 1, lastMetadataResults.get(i));
                             }
                         } else if ("content".equalsIgnoreCase(which) && lastContentResults != null) {
-                            // convert content results to file list
                             List<FileRecord> files = lastContentResults.stream().map(r -> r.file).toList();
                             engine.resort(files, by, asc);
                             System.out.println("Re-sorted content results (by file metadata):");
@@ -116,20 +141,46 @@ public class Main {
                     } else if (line.equalsIgnoreCase("clear")) {
                         db.clearAll();
                         System.out.println("Index cleared.");
-                    } else {
+                    }else if (line.equalsIgnoreCase("reports")) {
+    try (Statement st = db.getConnection().createStatement()) {
+        System.out.println("1) Average file size:");
+        try (ResultSet rs = st.executeQuery("SELECT AVG(file_size) AS average_file_size FROM files_found")) {
+            if (rs.next()) System.out.println("average_file_size = " + rs.getDouble("average_file_size"));
+        }
+
+        System.out.println("\n2) Directories with PDF files:");
+        try (ResultSet rs = st.executeQuery("SELECT DISTINCT s.directory_path FROM search_history s JOIN files_found f ON s.search_id = f.search_id WHERE f.file_name LIKE '%.pdf'")) {
+            while (rs.next()) System.out.println(rs.getString(1));
+        }
+
+        System.out.println("\n3) Error logs:");
+        try (ResultSet rs = st.executeQuery("SELECT log_id, event_description, log_time FROM log_events WHERE event_type = 'ERROR' ORDER BY log_time DESC")) {
+            while (rs.next()) System.out.printf("%d | %s | %s%n", rs.getInt(1), rs.getString(2), rs.getString(3));
+        }
+
+        System.out.println("\n4) Searches having at least one file > 1MB:");
+        try (ResultSet rs = st.executeQuery("SELECT DISTINCT s.search_id, s.directory_path FROM search_history s JOIN files_found f ON s.search_id = f.search_id WHERE f.file_size > 1000000")) {
+            while (rs.next()) System.out.printf("%d | %s%n", rs.getInt(1), rs.getString(2));
+        }
+    } catch (Exception ex) {
+        LOG.error("Reports failed: {}", ex.getMessage());
+        System.err.println("Reports failed: " + ex.getMessage());
+    }
+}
+ else {
                         System.out.println("Unknown command. Type 'help'.");
                     }
                 } catch (Exception ex) {
                     LOG.error("Error handling command '{}': {}", line, ex.getMessage());
                     System.err.println("Error: " + ex.getMessage());
                 }
-            } // loop
+            }
+            in.close();
         } catch (Exception e) {
             LOG.error("Fatal: {}", e.getMessage());
             e.printStackTrace();
         }
     }
-
     private static void printHelp() {
         System.out.println("Commands:");
         System.out.println("  index <dir>                     - index files under <dir> (metadata + content for text files)");

@@ -1,0 +1,7 @@
+com\example\search\SearchEngine$SearchResult.class
+com\example\search\FileScanner.class
+com\example\search\Main.class
+com\example\search\Indexer.class
+com\example\search\DBHelper.class
+com\example\search\FileRecord.class
+com\example\search\SearchEngine.class
